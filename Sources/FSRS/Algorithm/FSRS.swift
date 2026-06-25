@@ -22,7 +22,7 @@ public class FSRS: FSRSAlgorithm {
         }
     }
     
-    override init(parameters: FSRSParameters) {
+    override public init(parameters: FSRSParameters) {
         super.init(parameters: parameters)
     }
     
@@ -154,7 +154,7 @@ public class FSRS: FSRSAlgorithm {
      * const recordLogItem = f.repeat(card, new Date(), Rating.Again, nextAfterHandler);
      * ```
      */
-    func next(
+    public func next(
         card: Card,
         now: Date,
         grade: Rating,

@@ -144,8 +144,8 @@ public struct Card: Equatable, Codable {
 }
 
 public struct RecordLogItem: Codable, Equatable {
-    var card: Card
-    var log: ReviewLog
+    public var card: Card
+    public var log: ReviewLog
 }
 
 public typealias RecordLog = [Rating: RecordLogItem]
@@ -156,8 +156,8 @@ public struct FSRSParameters: Codable, Equatable {
     var w: [Double]
     var enableFuzz: Bool
     var enableShortTerm: Bool
-    
-    init(
+
+    public init(
         requestRetention: Double? = nil,
         maximumInterval: Double? = nil,
         w: [Double]? = nil,
